@@ -5,7 +5,7 @@ Here are a list of updates made during the month of March.
 ### Theme
 The Theme object has been improved to allow defining the properties through Json. The Overview application now supports the current dark theme as well as a classic theme. The classic theme resembles old Windows OS GUI interface such as Windows 95. In order to do this, various controls now have a 3D option to mirror the look of these classic controls.
 
-[Images/March22/Overview_Dark.png]] [[Images/March22/Overview_Classic.png]]
+[[Images/March22/Overview_Dark.png]] [[Images/March22/Overview_Classic.png]]
 
 The Overview application can switch between these two themes from the menu bar under 'Themes'.
 
