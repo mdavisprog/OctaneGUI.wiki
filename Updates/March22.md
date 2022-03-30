@@ -1,4 +1,3 @@
-
 # March 2022
 
 Here are a list of updates made during the month of March.
@@ -6,19 +5,19 @@ Here are a list of updates made during the month of March.
 ### Theme
 The Theme object has been improved to allow defining the properties through Json. The Overview application now supports the current dark theme as well as a classic theme. The classic theme resembles old Windows OS GUI interface such as Windows 95. In order to do this, various controls now have a 3D option to mirror the look of these classic controls.
 
-[[Updates/2022/March/Overview_Dark.png]] [[Updates/2022/March/Overview_Classic.png]]
+[Images/March22/Overview_Dark.png]] [[Images/March22/Overview_Classic.png]]
 
 The Overview application can switch between these two themes from the menu bar under 'Themes'.
 
 ### ComboBox
 A ComboBox control has been introduced.
 
-[[Updates/2022/March/ComboBox.png]]
+[[Images/March22/ComboBox.png]]
 
 ### Disable buttons
 Buttons can now be disabled through the 'Disabled' flag or the 'SetDisabled' API function call.
 
-[[Updates/2022/March/Button_Disabled.png]]
+[[Images/March22/Button_Disabled.png]]
 
 ### Text
 Text controls now support newline characters. The text will properly split and move to the next line when a newline character is detected.
@@ -34,7 +33,7 @@ To enable, add a 'Multiline' property and set it to true. This will make the con
 
 A 'ReadOnly' property has been introduced. This will allow for text to be set, but not modifiable. The ComboBox control makes use of this feature.
 
-[[Updates/2022/March/TextInput_Multiline.png]]
+[[Images/March22/TextInput_Multiline.png]]
 
 ### Unit Tests
 A unit test framework has been introduced. Unit tests are made up of test suites with each suite having a number of test cases. This is built as an app and can be found under the Apps/Tests folder in the repository. Running the executable will run all test suites. The name of a test suite can be given to only run that single test suite.
@@ -47,7 +46,7 @@ Below are the current test suites implemented, with more to come in the future.
 * Json
 * Variant
 
-[[Updates/2022/March/Tests.png]]
+[[Images/March22/Tests.png]]
 
 ### TextureCache
 A TextureCache object has been introduced to manage loading any textures used for Image controls.
