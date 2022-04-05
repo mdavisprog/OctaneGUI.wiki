@@ -1,4 +1,4 @@
-Welcome to the OctaneUI wiki!
+Welcome to the OctaneGUI wiki!
 
 ### Monthly Updates
 * 2022
