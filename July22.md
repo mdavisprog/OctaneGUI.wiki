@@ -23,7 +23,7 @@
 	* [Resizable](#Resizable)
 * [WindowContainer](#WindowContainer)
 
-[[Images/July22/Overview_Dark.json]] [[Images/July22/Overview_Classic.json]]
+[[Images/July22/Overview_Dark.png]] [[Images/July22/Overview_Classic.png]]
 
 Here is a list of updates made during the month of July. Much of the progress this month has been made on the Designer app and controls that are associated with it. More tests have been added to increase coverage. Build scripts have also been provided. This allows for a quick way of building the project and a consistent process across machines and developers. 
 
