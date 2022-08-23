@@ -14,8 +14,8 @@ A 'Picker' checkbox is available to allow for interacting with the inspected win
 ## Profiler
 Command: 'profile'
 Arguments:
-	* 'enable' or 'e': Starts a profiling session.
-	* 'disable' or 'd': Ends a profiling session.
+* 'enable' or 'e': Starts a profiling session.
+* 'disable' or 'd': Ends a profiling session.
 
 The profiler tool gathers stats during a profiling session that is displayed when the session ends. The tool is made up of two containers. The top container displays a bar graph showing either the total frame time of each update, or the total event count. The bottom container shows a tree of the currently selected frame. The tree is the list of events that can be expanded and each tree row dispays its frame time and event count. This can be used to drill down and find problematic areas of a single frame.
 
@@ -27,6 +27,6 @@ The Texture Viewer tool will display window and show a list of all loaded textur
 ## Dump Json
 Command: 'dumpjson'
 Arguments:
-	* 'pretty': Splits objects and arrays into separate lines for readability.
+* 'pretty': Splits objects and arrays into separate lines for readability.
 
 This command will print out a json string representation of all of the controls for the window. The output is also copied into the system clipboard so it can be pasted into a separate file.
