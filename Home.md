@@ -1,9 +1,12 @@
 Welcome to the OctaneGUI wiki!
 
-### Monthly Updates
+# Monthly Updates
 * 2022
 	* [July](July22)
 	* [June](June22)
 	* [May](May22)
 	* [April](April22)
 	* [March](March22)
+
+# Documentation
+* [Tools](Tools)
