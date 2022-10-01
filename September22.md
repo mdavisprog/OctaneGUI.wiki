@@ -23,7 +23,7 @@ Here is a list of updates during the month of September. Some of the updates wil
 
 This month saw two major updates. One was support for high resolution displays such as the Retina displays found on Macs. Supporting this required use of SVG images for icons so that scaling can properly occur. The other major feature is support for custom title bars. The current implementation is not quite customizable yet, but is a good first step towards that direction.
 
-<img src=https://github.com/mdavisprog/OctaneGUI/wiki/Images/September22/Window_High_Res.png width=50%> <img src=https://github.com/mdavisprog/OctaneGUI/wiki/Images/September22/Window_Low_Res.png width=50%>
+[[Images/September22/Window_High_Res.png]] [[Images/September22/Window_Low_Res.png]]
 
 ## Application
 Window event processing has been changed to process all possible events within a single loop. Prior to this change, each window would only process a single event per frame, which caused noticable input lag on weaker hardware. This change allows the input to feel more responsive.
@@ -41,7 +41,7 @@ A Credits file has been added to properly credit projects that are used in both 
 ### Windowing
 Support for forcing modal windows to always be on top. Each platform needed their own implementation to fully support this.
 
-[[Images/September22/Window_Modal_Top.gif]]
+[[Images/September22/WIndow_Modal_Top.gif]]
 
 #### SDL2
 Event handling has been changed to help support events which may be needed for other windows. Events for windows other than the current one being processed may be pumped and these events need to be stored for when the associated window starts processing events. On Linux, events may not have a defined window, so these events should be propagated to all windows, such as the mouse released event when outside of all windows.
