@@ -11,5 +11,5 @@ Welcome to the OctaneGUI wiki!
 	* [March](March22)
 
 # Documentation
-* [Classes](Documentation/TOC.md)
+* [Classes](Documentation/TOC)
 * [Tools](Tools)
