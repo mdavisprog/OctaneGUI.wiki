@@ -11,5 +11,5 @@ Welcome to the OctaneGUI wiki!
 	* [March](March22)
 
 # Documentation
-* [Classes](https://github.com/mdavisprog/OctaneGUI/wiki/Documentation/TOC.md)
+* [Classes](https://github.com/mdavisprog/OctaneGUI/wiki/TOC)
 * [Tools](Tools)
