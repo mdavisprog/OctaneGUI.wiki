@@ -15,7 +15,7 @@
 
 [[Images/November22/Splitter_Fit.png]]
 
-Here is the list of updates for the month of November. Major improvements include changes to the Splitter and Table controls. The Splitter control now allows for more than two containers. The Table control now uses the Splitter control for its header and allowing for each column to be resizable. For a full list of updates, please refer to the commit history. Thanks to [Waqar144](https://github.com/Waqar144) for providing additional support.
+Here is the list of updates for the month of November. Major improvements include changes to the Splitter and Table controls. The Splitter control now allows for more than two containers. The Table control now uses the Splitter control for its header and allowing for each column to be resizable. For a full list of updates, please refer to the [commit](https://github.com/mdavisprog/OctaneGUI/commits/6eefb96db9a51b067bf612f7a757889f3f12c50c) history. Thanks to [Waqar144](https://github.com/Waqar144) for providing additional support.
 
 ## Code Base
 The project is now compiled with the max warning levels and all warnings are now treated as errors. This is an effort to attempt to catch errors at compile time. The compilers that the code base has been tested against are MSVC, AppleClang, and GCC.
