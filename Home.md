@@ -2,6 +2,7 @@ Welcome to the OctaneGUI wiki!
 
 # Monthly Updates
 * 2022
+	* [December](December22)
 	* [November](November22)
 	* [October](October22)
 	* [September](September22)
