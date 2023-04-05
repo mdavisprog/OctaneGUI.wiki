@@ -8,7 +8,7 @@
 * [Scrollable Container](#Scrollable-Container)
 * [Splitter](#Splitter)
 * [Test Input](#Test-Input)
-* [Tools]
+* [Tools](#Tools)
     * [Command Palette](#Command-Palette)
 * [Unit Tests](#Unit-Tests)
 * [Window](#Window)
