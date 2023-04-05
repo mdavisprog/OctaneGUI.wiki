@@ -27,6 +27,8 @@ There should only be a single instance of the Application class for any applicat
 |SetMouseCursor|This function will invoke the callback given to SetOnSetMouseCursur which should be implemented by the frontend.<br><br>TargetThe Window object requesting the change. CursorThe mouse cursor type defined by the Cursor enum. The Application object for chaining. |
 |FS|const FileSystem reference. |
 |FS|FileSystem reference. |
+|LS|const LanguageServer reference. |
+|LS|LanguageServer reference. |
 |SetOnWindowAction|This callback is invoked whenever a window requests an action to occur in the frontend, such as window creation, destruction, reposition, etc. Refer to the WindowAction enum for a list of actions that may be requested.<br><br>FnThe OnWindowActionSignature callback. The Application object to allow for chaining methods. |
 |SetOnPaint|This callback is invoked whenever a Window object needs to be repainted due to any updates that may have occurred within the window.<br><br>FnThe OnWindowPaintSignature callback. The Application object to allow for chaining methods. |
 |SetOnNewFrame|A new frame occurs during a Run loop whenever a new iteration begins and before any updates to Window objects are applied.<br><br>FnAn OnEmptySignature callback. The Application object to allow for chaining methods. |

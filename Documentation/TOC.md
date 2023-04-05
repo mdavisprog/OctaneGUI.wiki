@@ -24,6 +24,7 @@
 			* [TextInput](https://github.com/mdavisprog/OctaneGUI/wiki/TextInput)
 		* [Splitter](https://github.com/mdavisprog/OctaneGUI/wiki/Splitter)
 		* [Tree](https://github.com/mdavisprog/OctaneGUI/wiki/Tree)
+	* [CustomControl](https://github.com/mdavisprog/OctaneGUI/wiki/CustomControl)
 	* [Image](https://github.com/mdavisprog/OctaneGUI/wiki/Image)
 	* [Panel](https://github.com/mdavisprog/OctaneGUI/wiki/Panel)
 	* [ScrollableViewInteraction](https://github.com/mdavisprog/OctaneGUI/wiki/ScrollableViewInteraction)
@@ -32,3 +33,4 @@
 	* [TextSelectable](https://github.com/mdavisprog/OctaneGUI/wiki/TextSelectable)
 		* [MenuItem](https://github.com/mdavisprog/OctaneGUI/wiki/MenuItem)
 * [ControlList](https://github.com/mdavisprog/OctaneGUI/wiki/ControlList)
+* [LanguageServer](https://github.com/mdavisprog/OctaneGUI/wiki/LanguageServer)
