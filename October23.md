@@ -1,4 +1,4 @@
-# November 2023
+# October 2023
 
 * [Application](#Application)
     * [System Info](#System-Info)
@@ -15,7 +15,7 @@
 * [Unit Tests](#Unit-Tests)
 * [Window](#Window)
 
-Here is a list of updates for November 2023 which includes updates since March 2023. The Canvas control has been introduced, along with a plethora of fixes and updates to current controls and systems. For a full list of updates, please refer to the [commit](https://github.com/mdavisprog/OctaneGUI) history.
+Here is a list of updates for October 2023 which includes updates since March 2023. The Canvas control has been introduced, along with a plethora of fixes and updates to current controls and systems. For a full list of updates, please refer to the [commit](https://github.com/mdavisprog/OctaneGUI) history.
 
 ## Application
 Member variables wrapped in the TOOLS condition have been moved to always be compiled. This caused issues with other projects using OctaneGUI and using a version of the library which was compiled with TOOLS enabled while the user project did not define this flag. This change prevents this discrepancy from occurring.
@@ -80,7 +80,7 @@ Application
 ## Canvas
 The Canvas control has been introduced to allow for painting controls in an infinite, scrollable area. The user can pan the control by clicking and dragging the left mouse button.
 
-[[Images/November23/Canvas.gif]]
+[[Images/October23/Canvas.gif]]
 
 ## CMake
 An OctaneGUIConfig.cmake has been introduced that can be found using find_package. When found, the configuration will add the OctaneGUI directory as a sub-directory for it to be compiled. Applications will not be compiled through this configuration.
@@ -121,7 +121,7 @@ List.To<OctaneGUI::TextButton>("ButtonContextMenu")->SetOnCreateContextMenu([&](
 });
 ```
 
-[[Images/November23/ContextMenu.png]]
+[[Images/October23/ContextMenu.png]]
 
 ### Theme
 Retrieving the theme property through a control will now check if the parent control has a theme property overridden. This allows theme properties modified for a top-level control or container to be propagated down to all child controls.
@@ -136,7 +136,7 @@ ThemedContainer->SetProperty(OctaneGUI::ThemeProperties::Text, OctaneGUI::Color{
 ThemedContainer->AddControl<OctaneGUI::Text>()->SetText(U"Container's Theme Text Color");
 ```
 
-[[Images/November23/Theme_Propagate.png]]
+[[Images/October23/Theme_Propagate.png]]
 
 ## Mouse
 Added None mouse cursor type. This can be used to hide the mouse cursor. The Frontends have been updated to account for this new type.
@@ -156,7 +156,7 @@ Application.Tools()->RegisterCommand(U"MyCommand", [](const std::vector<std::u32
 ### Mouse {#Tools-Mouse}
 A new Mouse window has been added, which can be summoned with the 'mouse' command. This window displays the current window the mouse is interacting with, the hovered control, the focused control, and the mouse position.
 
-[[Images/November23/Tools_Mouse.png]]
+[[Images/October23/Tools_Mouse.png]]
 
 ## Unit Tests
 The following test suites have been updated:
