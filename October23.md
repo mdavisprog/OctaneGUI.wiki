@@ -15,7 +15,7 @@
 * [Unit Tests](#Unit-Tests)
 * [Window](#Window)
 
-Here is a list of updates for October 2023 which includes updates since March 2023. The Canvas control has been introduced, along with a plethora of fixes and updates to current controls and systems. For a full list of updates, please refer to the [commit](https://github.com/mdavisprog/OctaneGUI) history.
+Here is a list of updates for October 2023 which includes updates since March 2023. The Canvas control has been introduced, along with a plethora of fixes and updates to current controls and systems. For a full list of updates, please refer to the [commit](https://github.com/mdavisprog/OctaneGUI/commits/2023.10) history.
 
 ## Application
 Member variables wrapped in the TOOLS condition have been moved to always be compiled. This caused issues with other projects using OctaneGUI and using a version of the library which was compiled with TOOLS enabled while the user project did not define this flag. This change prevents this discrepancy from occurring.
